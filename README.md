@@ -17,6 +17,13 @@ I am learning Terraform through KodeKloud and implementing practical exercises t
 - Troubleshoot Terraform configurations.
 - Prepare for AWS DevOps and SRE interviews.
 
+## What You’ll Learn
+Infrastructure as Code, the role of Terraform, installation, and HashiCorp Configuration Language (HCL) basics
+Providers, input and output variables, resource attributes, dependencies, lifecycle rules, data sources, meta-arguments, and version constraints
+Terraform state, remote state and state locking with an S3 backend, and Terraform state commands
+Provisioning AWS services such as IAM, S3, DynamoDB, and EC2 with Terraform
+Provisioners, resource taints, debugging, import, modules, functions, conditional expressions, workspaces, and Terraform Cloud
+
 ## Tech Stack
 
 | Technology | Purpose |
